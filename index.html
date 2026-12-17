@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopora | Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="#" class="logo">Shopora<span>.</span></a>
+
+    <input type="text" id="searchInput"
+      placeholder="Search products...">
+
+    <button class="cart-btn" onclick="toggleCart()">
+      🛒 Cart <span id="cartCount">0</span>
+    </button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="tagline">NEW COLLECTION 2026</p>
+    <h1>Discover Your<br>Perfect Style.</h1>
+    <p>Explore premium products at amazing prices.</p>
+    <a href="#products" class="shop-btn">Shop Now →</a>
+  </div>
+  <div class="hero-image">🛍️</div>
+</section>
+
+<section class="categories">
+  <h2>Explore Categories</h2>
+  <div class="category-list">
+    <button class="active" onclick="filterProducts('All',this)">All</button>
+    <button onclick="filterProducts('Fashion',this)">Fashion</button>
+    <button onclick="filterProducts('Electronics',this)">Electronics</button>
+    <button onclick="filterProducts('Accessories',this)">Accessories</button>
+  </div>
+</section>
+
+<section class="products-section" id="products">
+  <div class="section-heading">
+    <div>
+      <p class="tagline">OUR COLLECTION</p>
+      <h2>Featured Products</h2>
+    </div>
+    <p>Find something you love.</p>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <button onclick="toggleCart()">✕</button>
+  </div>
+
+  <div id="cartItems"></div>
+
+  <div class="cart-footer">
+    <h3>Total: <span id="cartTotal">₹0</span></h3>
+    <button class="checkout-btn" onclick="checkout()">
+      Proceed to Checkout
+    </button>
+  </div>
+</aside>
+
+<footer>
+  <h2>Shopora.</h2>
+  <p>Your style, your choice. Happy Shopping!</p>
+  <p>© 2026 Shopora. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
